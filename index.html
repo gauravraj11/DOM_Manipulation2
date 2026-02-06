@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Event Handling Demo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <h2>Event Handling: Bubbling, Capturing & preventDefault</h2>
+
+    <!-- Parent Box -->
+    <div class="box outer" id="outer">
+        Outer Box
+
+        <!-- Middle Box -->
+        <div class="box middle" id="middle">
+            Middle Box
+
+            <!-- Inner Box -->
+            <div class="box inner" id="inner">
+                Inner Box <br /><br />
+
+                <!-- Anchor for preventDefault demo -->
+                <a href="https://www.google.com" id="myLink">
+                    Go to Google
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
