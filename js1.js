@@ -4,20 +4,9 @@ let btn =document.getElementById('abcd');
 btn.addEventListener('mouseover', (evt)=>{
 
     // console.log(evt);
-    //  console.log(evt.type);
+    // console.log(evt.type);
      
     alert('first click');
-})
-
-
-
-
-
-
-
-
-
-
 
 // btn.addEventListener('click', ()=>{
 //     alert('second click');
